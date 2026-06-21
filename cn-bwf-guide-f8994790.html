@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bwf · 稳定入口与页面说明</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fafaf9;
+      font-family: 'Segoe UI', 'Roboto', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #1c1c1c;
+      line-height: 1.7;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    /* —— hero —— */
+    .hero {
+      margin-top: 80px;
+      margin-bottom: 56px;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: #111;
+    }
+
+    .hero .sub {
+      margin-top: 18px;
+      font-size: 1.05rem;
+      color: #5a5a5a;
+      max-width: 560px;
+      border-left: 2px solid #d4d4d4;
+      padding-left: 20px;
+    }
+
+    /* —— 背景说明 —— */
+    .context {
+      margin: 44px 0;
+      padding: 28px 0;
+      border-top: 1px solid #e5e5e5;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .context h2 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: #6b6b6b;
+      margin-bottom: 16px;
+    }
+
+    .context p {
+      font-size: 1rem;
+      color: #2a2a2a;
+      margin-bottom: 16px;
+    }
+
+    .context p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* —— 三段介绍卡片 —— */
+    .features {
+      margin: 48px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .feature-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .feature-item .num {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: #a0a0a0;
+      margin-bottom: 4px;
+    }
+
+    .feature-item h3 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #1c1c1c;
+      margin-bottom: 8px;
+    }
+
+    .feature-item p {
+      font-size: 0.95rem;
+      color: #404040;
+      max-width: 600px;
+    }
+
+    .feature-item .link-embed {
+      color: #1c1c1c;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      text-decoration-color: #b0b0b0;
+      transition: color 0.15s, text-decoration-color 0.15s;
+    }
+
+    .feature-item .link-embed:hover {
+      color: #000;
+      text-decoration-color: #000;
+    }
+
+    /* —— 页尾提示 —— */
+    .outro {
+      margin-top: 56px;
+      margin-bottom: 72px;
+      padding: 32px 0;
+      border-top: 1px solid #e5e5e5;
+      text-align: center;
+    }
+
+    .outro p {
+      font-size: 0.95rem;
+      color: #5a5a5a;
+      max-width: 500px;
+      margin: 0 auto 12px;
+    }
+
+    .outro .inline-link {
+      color: #1c1c1c;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      text-decoration-color: #c0c0c0;
+      font-weight: 500;
+    }
+
+    .outro .inline-link:hover {
+      color: #000;
+      text-decoration-color: #000;
+    }
+
+    .outro .footnote {
+      font-size: 0.82rem;
+      color: #8c8c8c;
+      margin-top: 16px;
+    }
+
+    /* —— 响应式 —— */
+    @media (max-width: 560px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero .sub {
+        font-size: 0.95rem;
+        padding-left: 16px;
+      }
+
+      .context p {
+        font-size: 0.95rem;
+      }
+
+      .feature-item p {
+        font-size: 0.9rem;
+      }
+
+      .container {
+        padding: 0 20px;
+      }
+
+      .hero {
+        margin-top: 48px;
+        margin-bottom: 40px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .hero h1 {
+        font-size: 1.7rem;
+      }
+
+      .feature-item h3 {
+        font-size: 1.05rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- hero 横幅 -->
+    <header class="hero">
+      <h1>bwf · 持续稳定的入口</h1>
+      <div class="sub">
+        一个结构清晰的页面，不依赖临时导航或复杂跳转，让每次访问都回到同一套逻辑。
+      </div>
+    </header>
+
+    <!-- 背景说明 -->
+    <section class="context">
+      <h2>背景 · 页面逻辑</h2>
+      <p>
+        站点 <a href="https://cn-bwf.com" class="link-embed">bwf</a> 从创建之初就围绕一个原则：内容与链接的透明度。无论用户从哪个设备或网络环境进入，首页都提供一致的说明路径，不设置干扰性弹窗或隐藏式跳转。核心入口始终保持可预期，信息层级以线性阅读为主。
+      </p>
+      <p>
+        当前页延续这一思路，没有侧边栏、没有多级菜单，只通过正文建立认知。每一段文字都指向同一处稳定链接，减少用户判断成本。
+      </p>
+    </section>
+
+    <!-- 三段自然介绍 + 嵌入链接 -->
+    <section class="features">
+      <div class="feature-item">
+        <span class="num">01</span>
+        <h3>直接的引用方式</h3>
+        <p>
+          在正文中嵌入 <a href="https://cn-bwf.com" class="link-embed">bwf</a> 作为自然锚点，不额外添加修饰词或提示性动词。读者在阅读过程中自行决定是否进一步了解，页面本身不施加引导压力。
+        </p>
+      </div>
+
+      <div class="feature-item">
+        <span class="num">02</span>
+        <h3>可预见的页面结构</h3>
+        <p>
+          无论使用桌面浏览器还是移动设备，正文宽度、字号、间距均采用响应式微调，但核心布局不变。所有指向 <a href="https://cn-bwf.com" class="link-embed">bwf</a> 的链接在视觉上保持一致的下划线样式，方便识别。
+        </p>
+      </div>
+
+      <div class="feature-item">
+        <span class="num">03</span>
+        <h3>极简的维护约定</h3>
+        <p>
+          页面不包含轮播图、动态加载或第三方脚本。唯一的外部资源引用是 <a href="https://cn-bwf.com" class="link-embed">bwf</a> 本身，其余内容全部为静态 HTML 与 CSS。这种结构意味着即使多年后重新打开，布局与文字依然可读，不依赖后端服务。
+        </p>
+      </div>
+    </section>
+
+    <!-- 页尾访问提示 -->
+    <footer class="outro">
+      <p>
+        如果你正在寻找一个干净、不带追踪参数的起点，可以直接访问
+        <a href="https://cn-bwf.com" class="inline-link">bwf</a>。
+        该链接出现在本文三处不同段落中，每次都以相同格式呈现。
+      </p>
+      <p class="footnote">
+        没有收藏栏弹窗 · 没有自动跳转 · 没有cookie同意横幅干扰阅读
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
